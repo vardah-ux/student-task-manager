@@ -30,3 +30,5 @@ organize and manage their academic tasks.
    python app.py
 
 3. Open http://127.0.0.1:5000 in your browser.
+
+4. Automatic Deployment Test - GitHub Actions CI/CD

@@ -1,0 +1,31 @@
+
+{% extends "base.html" %}
+
+{% block title %}Home - Student Task Manager{% endblock %}
+
+{% block content %}
+
+<section class="hero">
+    <h1>Welcome to Student Task Manager</h1>
+    <p>Organize your academic life and stay productive.</p>
+    <a class="btn" href="/tasks">Manage My Tasks</a>
+</section>
+
+<section class="cards">
+    <div class="card">
+        <h2>{{ total }}</h2>
+        <p>Total Tasks</p>
+    </div>
+
+    <div class="card">
+        <h2>{{ completed }}</h2>
+        <p>Completed Tasks</p>
+    </div>
+
+    <div class="card">
+        <h2>{{ total - completed }}</h2>
+        <p>Pending Tasks</p>
+    </div>
+</section>
+
+{% endblock %}
